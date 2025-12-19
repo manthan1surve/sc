@@ -29,3 +29,23 @@
 .rounded-full.bg-size-125 {
   background-size: 125%;
 }
+/* Ripple effect styles */
+.ripple-container {
+  position: relative;
+  overflow: hidden; /* ensures ripple doesn't go outside */
+}
+
+.ripple {
+  position: absolute;
+  border-radius: 50%;
+  transform: scale(0);
+  animation: ripple-effect 600ms linear;
+  background: rgba(255, 255, 255, 0.4); /* ripple color */
+}
+
+@keyframes ripple-effect {
+  to {
+    transform: scale(4);
+    opacity: 0;
+  }
+}

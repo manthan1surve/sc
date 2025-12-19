@@ -1,17 +1,32 @@
+"use client";
+
 import Image from "next/image";
-import Link from "next/link";
+import { useRouter } from "next/navigation";
+import React from "react";
 
 const Hero = () => {
+  const router = useRouter();
+
+  const handleDownload = () => {
+    const a = document.createElement("a");
+    a.href = "/Systematic Chaos 2025 Brochure.pdf";
+    a.download = "Systematic Chaos 2025 Brochure";
+    a.target = "_blank";
+    document.body.appendChild(a);
+    a.click();
+    a.remove();
+  };
+
   return (
     <div className="w-full z-10 flex flex-col-reverse lg:flex-row justify-between items-start lg:items-center gap-12 px-4 xl:px-0 xl:max-w-6xl mx-auto">
       <div className="w-fit flex flex-col justify-start items-start gap-12">
-        <div className="w-fit flex flex-col justify-start items-start ">
+        <div className="w-fit flex flex-col justify-start items-start">
           <h1>
             <span className="text-2xl md:text-[40px] font-heading leading-[44px] md:leading-[77px]">
               Welcome to
             </span>
             <br />
-            <span className="text-secondary text-4xl md:text-[64px] font-heading font-heading leading-[44px] md:leading-[77px]">
+            <span className="text-secondary text-4xl md:text-[64px] font-heading leading-[44px] md:leading-[77px]">
               Systematic <br /> Chaos{" "}
             </span>
             <span className="text-2xl md:text-[40px] font-heading leading-[44px] md:leading-[77px]">
@@ -22,21 +37,27 @@ const Hero = () => {
             Where Brilliance Meets Adventure!
           </h3>
         </div>
+
+        {/* BUTTONS */}
         <div className="flex gap-x-4">
-          <Link
-            key="/events"
-            href="/events"
-            className="bg-ternary px-4 py-2 text-sm md:text-base font-normal capitalize"
+          {/* EXPLORE EVENTS */}
+          <button
+            type="button"
+            onClick={() => router.push("/events")}
+            className="px-4 py-2 text-sm md:text-base font-normal capitalize 
+            bg-white/20 backdrop-blur-md border border-white/20
+            shadow-lg hover:bg-white/30 transition rounded-lg"
           >
             Explore Events
-          </Link>
-          <Link
-            key="/brochure"
-            href="/Systematic Chaos 2025 Brochure.pdf"
-            download="Systematic Chaos 2025 Brochure"
-            target="_blank"
-            referrerPolicy="no-referrer"
-            className="border px-4 py-2 text-sm md:text-base font-normal capitalize bg-opacity-30 inline-flex items-center gap-x-2"
+          </button>
+
+          {/* BROCHURE DOWNLOAD */}
+          <button
+            type="button"
+            onClick={handleDownload}
+            className="px-4 py-2 text-sm md:text-base font-normal capitalize 
+            inline-flex items-center gap-x-2 bg-white/15 backdrop-blur-md 
+            border border-white/30 shadow-lg hover:bg-white/30 transition rounded-lg"
           >
             <Image
               src="/icons/download.svg"
@@ -46,9 +67,10 @@ const Hero = () => {
               quality={100}
             />
             Brochure
-          </Link>
+          </button>
         </div>
       </div>
+
       <Image
         src="/Logo.png"
         alt="systematic chaos logo"

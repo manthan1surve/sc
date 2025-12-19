@@ -13,6 +13,7 @@
     "@tsparticles/react": "^3.0.0",
     "@tsparticles/slim": "^3.0.2",
     "@vercel/speed-insights": "^1.0.2",
+    "framer-motion": "^12.23.25",
     "next": "14.0.4",
     "react": "^18",
     "react-dom": "^18",
