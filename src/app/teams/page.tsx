@@ -4,7 +4,7 @@ const Teams = () => {
 	return (
 		<main className="flex flex-col items-center justify-between gap-20 lg:gap-32 pb-12">
 			<div className="w-full flex flex-col justify-between items-start px-4 xl:px-0 xl:max-w-6xl mx-auto gap-20">
-				<h2 className="text-secondary text-[28px] md:text-[40px] font-heading leading-[48px]">
+				<h2 className="text-secondary text-[28px] md:text-[40px] font-normal leading-[48px]">
 					Our Pillars
 				</h2>
 				<div className="flex flex-wrap gap-20">
@@ -15,7 +15,7 @@ const Teams = () => {
 								Col. Prof.hemlata k.bagla
 							</div>
 							<div className="w-24 h-0.5 bg-secondary" />
-							<div className="mb-2 text-sm font-normal line-clamp-2">
+							<div className="mb-2 text-sm font-normal line-clamp-3">
 								Vice Chancellor, HSNC University, Mumbai
 							</div>
 						</div>
@@ -23,7 +23,7 @@ const Teams = () => {
 					<div className="mx-auto">
 						<div className="rounded-full border-ternary mx-auto w-48 h-48 lg:w-44 lg:h-44 bg-cover bg-center bg-[url('/teachers/dr-tejashree-shanba.jpg')]" />
 						<div className="flex flex-col gap-2 mt-6 w-52">
-							<div className="text-base font-semibold line-clamp-2 capitalize">
+							<div className="text-base font-semibold line-clamp-3 capitalize">
 								Prof (Dr.) tejashree v.shanbag
 							</div>
 							<div className="w-24 h-0.5 bg-secondary" />
@@ -75,7 +75,7 @@ const Teams = () => {
 								Dr. rakhi gupta
 							</div>
 							<div className="w-24 h-0.5 bg-secondary" />
-							<div className="mb-2 text-sm font-normal line-clamp-2">
+							<div className="mb-2 text-sm font-normal line-clamp-3">
 								HOD (Information Technology), K.C. College
 							</div>
 						</div>
@@ -87,7 +87,7 @@ const Teams = () => {
 								Mrs. Neha patel
 							</div>
 							<div className="w-24 h-0.5 bg-secondary" />
-							<div className="mb-2 text-sm font-normal line-clamp-2">
+							<div className="mb-2 text-sm font-normal line-clamp-3">
 								Teacher in-Charge for Systematic Chaos
 							</div>
 						</div>
@@ -153,7 +153,7 @@ const Teams = () => {
 						</div>
 					</div>
 				</div>
-				<h2 className="text-secondary text-[28px] md:text-[40px] font-heading leading-[48px]">
+				<h2 className="text-secondary text-[28px] md:text-[40px] font-normal leading-[48px]">
 					Core Committee
 				</h2>
 				<div className="flex flex-wrap gap-20">

@@ -14,7 +14,7 @@ const config: Config = {
       // primary: "#281159",
       // primary: "#200e47",
       primary: "#0a0424", //Dark Blue
-      secondary: "#d35170", //Pink
+      secondary: "#ea7e3f", //Pink
       ternary: "#B70AEC", //Dark Gray
       white: "#FFFFFF",
     },

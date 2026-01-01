@@ -34,64 +34,115 @@ const Background = () => {
   }, []);
 
   const options: ISourceOptions = useMemo(
-    () => ({
-      autoPlay: true,
-      fpsLimit: 120,
-      background: {
-        color: "#000000", // This can remain as a fallback if the image doesn't load
-        image: "url('Background.png')", // Path to your background image
-        position: "50% 50%", // Optional: Center the image
-        repeat: "no-repeat", // Optional: Prevent tiling
-        size: "cover", // Optional: Cover the entire canvas
-      },
-      particles: {
-        color: {
-          value: "#151341",
-        },
-        opacity: {
-          value: 0.5,
-        },
-        number: {
-          value: dynamicOptions.number,
-        },
-        links: {
+  () => ({
+    autoPlay: true,
+    fpsLimit: 120,
+
+    background: {
+      color: "#000000",
+      image: "url('Background.png')",
+      position: "50% 50%",
+      repeat: "no-repeat",
+      size: "cover",
+    },
+
+    // =========================
+    // 🔷 TRIANGLE NETWORK
+    // =========================
+    particles: {
+      number: { value: dynamicOptions.number },
+
+      color: { value: "#151341" },
+      opacity: { value: 0.5 },
+
+      links: {
+        enable: true,
+        distance: dynamicOptions.distance,
+        color: "#2c1c48",
+        opacity: 0.5,
+        width: 1,
+        triangles: {
           enable: true,
-          distance: dynamicOptions.distance,
-          color: "#151341",
-          opacity: 0.5,
-          width: 1,
-          triangles: {
+          color: "#7e60c0",
+          opacity: 0.25,
+        },
+      },
+
+      move: {
+        enable: true,
+        speed: 0.5,
+        direction: "none",
+        outModes: "out",
+      },
+    },
+
+    // =========================
+    // 🔥 FIRE EMITTER (NEW)
+    // =========================
+    emitters: {
+      position: { x: 50, y: 100 }, // bottom-center
+      rate: { quantity: 4, delay: 0.1 },
+      size: { width: 140, height: 0 },
+
+      particles: {
+        shape: { type: "circle" },
+
+        color: {
+          value: ["#ff4500", "#ff8c00", "#ffd700"],
+        },
+
+        opacity: {
+          value: { min: 0.3, max: 0.7 },
+          animation: {
             enable: true,
-            color: "#2c1c48", // purple
-            opacity: 0.5,
+            speed: 2,
+            startValue: "max",
+            destroy: "min",
           },
         },
+
+        size: {
+          value: { min: 1, max: 3 },
+          animation: {
+            enable: true,
+            speed: 3,
+            startValue: "min",
+            destroy: "max",
+          },
+        },
+
         move: {
           enable: true,
-          speed: 0.5,
-          direction: "none",
-          outModes: "out",
+          direction: "top",
+          speed: { min: 0.6, max: 1.4 },
+          outModes: { default: "destroy" },
+        },
+
+        life: {
+          duration: { value: { min: 1, max: 2 } },
+          count: 1,
         },
       },
-      interactivity: {
-        events: {
-          onHover: {
-            enable: true,
-            mode: "repulse",
-          },
-        },
-        modes: {
-          repulse: {
-            distance: 50,
-          },
-          push: {
-            enable: false,
-          },
+    },
+
+    interactivity: {
+      events: {
+        onHover: {
+          enable: true,
+          mode: "repulse",
         },
       },
-    }),
-    [dynamicOptions.distance, dynamicOptions.number]
-  );
+      modes: {
+        repulse: { distance: 80 },
+      },
+    },
+
+    detectRetina: true,
+  }),
+  [dynamicOptions.distance, dynamicOptions.number]
+);
+
+
   
 
   if (init) {

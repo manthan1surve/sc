@@ -18,10 +18,10 @@ const AboutUs = () => {
           className="mx-auto lg:mx-0 lg:ml-0 px-4 lg:px-0 shrink-0"
         />
         <div className="flex flex-col gap-6">
-          <h2 className="text-secondary text-[28px] md:text-[40px] font-heading leading-[48px]">
+          <h2 className="text-secondary text-[28px] md:text-[40px] font-body leading-[48px]">
             What is <br /> Systematic Chaos?
           </h2>
-          <p>
+          <p className="font-lora">
             Systematic Chaos is our annual cultural intercollegiate festival,
             proudly hosted by the IT department at Colaba campus. Rooted in a
             legacy of excellence, our festival is more than an event - it&apos;s
@@ -32,7 +32,7 @@ const AboutUs = () => {
         </div>
       </div>
       <div className="w-full z-10 flex flex-col justify-between items-start px-4 xl:px-0 xl:max-w-6xl mx-auto gap-9">
-        <h2 className="text-secondary text-[28px] md:text-[40px] font-heading leading-[48px]">
+        <h2 className="text-secondary text-[28px] md:text-[40px] font-body leading-[48px]">
           Past Sponsors
         </h2>
         <div className="w-full grid md:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 place-items-center gap-6 md:gap-y-8">

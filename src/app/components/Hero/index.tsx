@@ -22,18 +22,18 @@ const Hero = () => {
       <div className="w-fit flex flex-col justify-start items-start gap-12">
         <div className="w-fit flex flex-col justify-start items-start">
           <h1>
-            <span className="text-2xl md:text-[40px] font-heading leading-[44px] md:leading-[77px]">
+            <span className="text-2xl md:text-[40px] font-normal leading-[44px] md:leading-[77px]">
               Welcome to
             </span>
             <br />
-            <span className="text-secondary text-4xl md:text-[64px] font-heading leading-[44px] md:leading-[77px]">
+            <span className="text-secondary text-4xl md:text-[64px] font-normal leading-[44px] md:leading-[77px]">
               Systematic <br /> Chaos{" "}
             </span>
-            <span className="text-2xl md:text-[40px] font-heading leading-[44px] md:leading-[77px]">
+            <span className="text-2xl md:text-[40px] font-normal leading-[44px] md:leading-[77px]">
               2025.
             </span>
           </h1>
-          <h3 className="text-base md:text-xl font-normal capitalize">
+          <h3 className="text-base md:text-xl font-normal capitalize mt-4">
             Where Brilliance Meets Adventure!
           </h3>
         </div>
@@ -72,7 +72,7 @@ const Hero = () => {
       </div>
 
       <Image
-        src="/Logo.png"
+        src="/Logo2.png"
         alt="systematic chaos logo"
         width={540}
         height={540}

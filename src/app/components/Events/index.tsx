@@ -17,7 +17,7 @@ const Events = () => {
 
   return (
     <div className="w-full z-10 flex flex-col justify-between items-start px-4 xl:px-0 xl:max-w-6xl mx-auto gap-9">
-      <h2 className="text-secondary text-[28px] md:text-[40px] font-heading leading-[48px]">
+      <h2 className="text-secondary text-[28px] md:text-[40px] font-normal leading-[48px]">
         Events
       </h2>
       <Swiper
@@ -48,7 +48,7 @@ const Events = () => {
                     style={{
                       backgroundImage: `url("/events/${event.imageFile}")`,
                     }}
-                    className="relative flex flex-col justify-end items-start px-6 w-full md:w-[360px] pt-[520px] pb-6 gap-2 bg-cover bg-center before:content-[''] before:absolute before:inset-0 before:block before:bg-gradient-to-t before:from-primary before:from-20% before:opacity-80"
+                    className="relative flex flex-col justify-end items-start px-6 w-full md:w-[360px] pt-[520px] pb-6 gap-2 bg-cover bg-center before:content-[''] before:absolute before:inset-0 before:block before:bg-gradient-to-t before:from-primary before:from-20% before:opacity-80 rounded-lg overflow-hidden"
                   >
                     <span className="absolute bottom-32 lg:bottom-28 left-6 z-[1] text-8xl lg:text-9xl font-medium text-white opacity-10">
                       {event.id}

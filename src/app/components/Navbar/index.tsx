@@ -22,7 +22,7 @@ const Navbar = () => {
 
   const onScroll = () => {
     if (window.scrollY > 80) {
-      setClasses("py-2 lg:py-4 shadow-2xl bg-primary");
+      setClasses("py-2 lg:py-4 shadow-2xl bg-primary ");
     } else {
       setClasses("py-6");
     }
@@ -47,15 +47,15 @@ const Navbar = () => {
           className="justify-center items-center gap-2 md:gap-3 flex"
         >
           <Image
-            src="/Logo.png"
+            src="/Logo2.png"
             alt="systematic chaos logo"
-            width={logoIconSize}
-            height={logoIconSize}
+            width={60}
+            height={60}
             priority
             loading="eager"
             quality={100}
           />
-          <h4 className="text-lg md:text-xl font-heading uppercase">
+          <h4 className="text-xl md:text-2xl font-normal uppercase">
             systematic chaos
           </h4>
         </Link>

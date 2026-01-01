@@ -17,7 +17,7 @@ const Gallery = () => {
 
   return (
     <div className="w-full z-10 flex flex-col justify-between items-start px-4 xl:px-0 xl:max-w-6xl mx-auto gap-9">
-      <h2 className="text-secondary text-[28px] md:text-[40px] font-heading leading-[48px]">
+      <h2 className="text-secondary text-[28px] md:text-[40px] font-normal leading-[48px]">
         Gallery
       </h2>
       <div className="w-full h-[90vh] flex place-items-center overflow-clip">

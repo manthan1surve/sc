@@ -3,7 +3,7 @@ import Link from "next/link";
 const Venues = () => {
   return (
     <div className="w-full z-10 flex flex-col justify-between items-start px-4 xl:px-0 xl:max-w-6xl mx-auto gap-9">
-      <h2 className="text-secondary text-[28px] md:text-[40px] font-heading leading-[48px]">
+      <h2 className="text-secondary text-[28px] md:text-[40px] font-normal leading-[48px]">
         Venues
       </h2>
       <div className="w-full grid grid-cols-1 md:grid-cols-2 gap-6">
