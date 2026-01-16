@@ -65,7 +65,7 @@ const Footer = () => {
   return (
     <div className="w-full z-10 px-4 xl:px-0">
       {/* GLASS CARD */}
-      <div className="mx-auto xl:max-w-6xl bg-white/10 backdrop-blur-md border border-white/20 shadow-xl p-8">
+      <div className="mx-auto xl:max-w-6xl bg-white/10 backdrop-blur-md border border-white/20 shadow-2xl rounded-2xl p-8">
 
         <div className="w-full flex flex-col lg:flex-row gap-16">
           {/* LEFT */}

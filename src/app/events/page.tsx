@@ -66,7 +66,7 @@ const Events = () => {
             onChange={(e) => handleSearch(e.target.value)}
             className="w-full md:max-w-80 p-3 text-white placeholder:text-white placeholder:text-opacity-60
                        bg-white/5 backdrop-blur-md border border-white/20 shadow-sm
-                       outline-none focus:ring-2 focus:ring-secondary transition"
+                       outline-none rounded-xl focus:ring-2 focus:ring-secondary transition"
           />
         </div>
 

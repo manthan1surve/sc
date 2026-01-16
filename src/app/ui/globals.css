@@ -93,13 +93,18 @@ body {
   }
 }
 .glass-card {
-  background: rgba(255, 255, 255, 0.08);
-  backdrop-filter: blur(14px);
-  -webkit-backdrop-filter: blur(14px);
+  background: linear-gradient(
+    90deg,
+    rgba(255, 120, 60, 0.14),
+    rgba(120, 180, 255, 0.14)
+  );
+  backdrop-filter: blur(18px);
+  -webkit-backdrop-filter: blur(18px);
   border: 1px solid rgba(255, 255, 255, 0.18);
-  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.25);
-  transition: all 0.4s ease;
+  box-shadow: 0 10px 35px rgba(0, 0, 0, 0.35);
+  transition: all 0.35s ease;
 }
+
 
 /* text animation */
 .expand-text {
@@ -114,5 +119,10 @@ body {
 
 /* subtle zoom on hover */
 .glass-card:hover {
-  transform: scale(1.05);
+  transform: translateY(-6px) scale(1.03);
+  background: linear-gradient(
+    90deg,
+    rgba(255, 120, 60, 0.22),
+    rgba(120, 180, 255, 0.22)
+  );
 }

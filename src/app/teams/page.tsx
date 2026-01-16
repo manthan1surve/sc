@@ -7,14 +7,20 @@ const Card = ({ image, name, role }) => (
       style={{ backgroundImage: `url('${image}')` }}
     />
 
-    <div className="glass-card mt-6 w-52 p-4 rounded-xl text-center cursor-pointer">
+    {/* ✅ group added here */}
+    <div
+      className="group mt-6 w-52 p-4 rounded-2xl text-center cursor-pointer
+      bg-white/10 backdrop-blur-md border border-white/20 shadow-xl
+      transition-all duration-300 hover:scale-[1.03]"
+    >
       <div className="text-base font-semibold text-white capitalize">
         {name}
       </div>
 
       <div className="w-24 h-0.5 bg-secondary mx-auto my-2" />
 
-      <div className="expand-text text-sm text-white/80">
+      {/* ✅ group-hover triggers expand */}
+      <div className="expand-text text-sm text-white/80 group-hover:max-h-40">
         {role}
       </div>
     </div>

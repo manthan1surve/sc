@@ -56,7 +56,7 @@ const Hero = () => {
             type="button"
             onClick={() => router.push("/events")}
             className="px-4 py-2 text-sm md:text-base font-normal capitalize 
-            bg-white/20 backdrop-blur-md border border-white/20
+            bg-white/20 backdrop-blur-md border rounded-lg border-white/20
             shadow-lg hover:bg-white/30 transition"
           >
             Explore Events
@@ -67,7 +67,7 @@ const Hero = () => {
             onClick={handleDownload}
             className="px-4 py-2 text-sm md:text-base font-normal capitalize 
             inline-flex items-center gap-x-2 bg-white/15 backdrop-blur-md 
-            border border-white/30 shadow-lg hover:bg-white/30 transition"
+            border border-white/30 shadow-lg rounded-lg hover:bg-white/30 transition"
           >
             <Image
               src="/icons/download.svg"
