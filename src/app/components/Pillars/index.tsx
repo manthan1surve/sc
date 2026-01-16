@@ -1,54 +1,59 @@
 import Image from "next/image";
 import Link from "next/link";
 
+const PillarCard = ({ image, name, role }) => {
+  return (
+    <div className="mx-auto flex flex-col items-center">
+      {/* Image */}
+      <div
+        className="rounded-full border-ternary mx-auto w-48 h-48 lg:w-56 lg:h-56 bg-cover bg-center"
+        style={{ backgroundImage: `url('${image}')` }}
+      />
+
+      {/* Glass Card + Expand on Hover */}
+      <div
+        className="group mt-6 w-64 flex flex-col gap-2 rounded-2xl px-5 py-4 cursor-pointer
+        bg-white/10 backdrop-blur-xl border border-white/20 shadow-lg
+        transition-all duration-300 ease-in-out hover:scale-[1.03]"
+      >
+        <div className="text-lg lg:text-xl font-semibold line-clamp-2 capitalize">
+          {name}
+        </div>
+
+        <div className="w-24 h-0.5 bg-secondary" />
+
+        {/* Expand Role on Hover */}
+        <div
+          className="text-sm font-normal overflow-hidden max-h-10 transition-all duration-300 ease-in-out group-hover:max-h-40"
+        >
+          {role}
+        </div>
+      </div>
+    </div>
+  );
+};
+
 const Pillars = () => {
   return (
     <div className="w-full z-10 flex flex-col md:flex-row md:flex-wrap justify-between items-start px-4 xl:px-0 xl:max-w-6xl mx-auto gap-20">
       
-      <div className="mx-auto">
-        <div className="rounded-full border-ternary mx-auto w-48 h-48 lg:w-56 lg:h-56 bg-cover bg-center bg-[url('/teachers/dr-hemlata-bagla.jpg')]" />
+      <PillarCard
+        image="/teachers/dr-hemlata-bagla.jpg"
+        name="Col. Prof. Hemlata K. Bagla"
+        role="Vice Chancellor, HSNC University, Mumbai"
+      />
 
-        {/* ✅ Glass Card */}
-        <div className="glass-card rounded-2xl px-5 py-4 mt-6 w-64 flex flex-col gap-2">
-          <div className="text-lg lg:text-xl font-semibold line-clamp-2 capitalize">
-            Col. Prof.hemlata k.bagla
-          </div>
-          <div className="w-24 h-0.5 bg-secondary" />
-          <div className="mb-2 font-normal line-clamp-2">
-            Vice Chancellor, HSNC University, Mumbai
-          </div>
-        </div>
-      </div>
+      <PillarCard
+        image="/teachers/dr-tejashree-shanba.jpg"
+        name="Prof (Dr.) Tejashree V. Shanbag"
+        role="I/C Principal, K.C. College"
+      />
 
-      <div className="mx-auto">
-        <div className="rounded-full border-ternary mx-auto w-48 h-48 lg:w-56 lg:h-56 bg-cover bg-center bg-[url('/teachers/dr-tejashree-shanba.jpg')]" />
-
-        {/* ✅ Glass Card */}
-        <div className="glass-card rounded-2xl px-5 py-4 mt-6 w-64 flex flex-col gap-2">
-          <div className="text-lg lg:text-xl font-semibold line-clamp-3 capitalize">
-            Prof (Dr.) tejashree v.shanbag
-          </div>
-          <div className="w-24 h-0.5 bg-secondary" />
-          <div className="mb-2 font-normal line-clamp-2">
-            I/C Principal, K.C. College
-          </div>
-        </div>
-      </div>
-
-      <div className="mx-auto">
-        <div className="rounded-full border-ternary mx-auto w-48 h-48 lg:w-56 lg:h-56 bg-cover bg-center bg-[url('/teachers/dr-rakhi-gupta.jpg')]" />
-
-        {/* ✅ Glass Card */}
-        <div className="glass-card rounded-2xl px-5 py-4 mt-6 w-64 flex flex-col gap-2">
-          <div className="text-lg lg:text-xl font-semibold line-clamp-2 capitalize">
-            Dr. rakhi gupta
-          </div>
-          <div className="w-24 h-0.5 bg-secondary" />
-          <div className="mb-2 font-normal line-clamp-3">
-            HOD (Information Technology), K.C. College
-          </div>
-        </div>
-      </div>
+      <PillarCard
+        image="/teachers/dr-rakhi-gupta.jpg"
+        name="Dr. Rakhi Gupta"
+        role="HOD (Information Technology), K.C. College"
+      />
 
     </div>
   );
