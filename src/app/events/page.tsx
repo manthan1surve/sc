@@ -65,7 +65,7 @@ const Events = () => {
             defaultValue={searchParams.get("query")?.toString()}
             onChange={(e) => handleSearch(e.target.value)}
             className="w-full md:max-w-80 p-3 text-white placeholder:text-white placeholder:text-opacity-60
-                       bg-white/5 backdrop-blur-md border border-white/20 rounded-lg shadow-sm
+                       bg-white/5 backdrop-blur-md border border-white/20 shadow-sm
                        outline-none focus:ring-2 focus:ring-secondary transition"
           />
         </div>
@@ -120,7 +120,7 @@ const Events = () => {
                     {event.description}
                   </div>
                   <div className="w-24 h-0.5 bg-secondary" />
-                  <div className="capitalize">JAN 2025</div>
+                  <div className="capitalize">JAN 2026</div>
                 </div>
               </Link>
             ))}

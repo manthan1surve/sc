@@ -19,7 +19,7 @@ const config: Config = {
       white: "#FFFFFF",
     },
     backgroundImage: {
-      primaryImg: "url('/Background.png')", 
+      primaryImg: "url('/Background3.png')", 
     },
   },
   plugins: [],

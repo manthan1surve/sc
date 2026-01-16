@@ -9,17 +9,12 @@
   @font-face {
     font-family: "GoodTimesRg";
     src: local("GoodTimesRg"),
-      url("./fonts/GoodTimesRg.otf") format("opentype");
+      url("./fonts/Barakat.otf") format("opentype");
     font-weight: normal;
     font-style: normal;
     font-display: swap;
   }
 }
-
-/* Import Ubuntu */
-@import url("https://fonts.googleapis.com/css2?family=Ubuntu:wght@300;400;500;700&display=swap");
-
-@import url("https://fonts.googleapis.com/css2?family=Lora:wght@400;500;600&display=swap");
 
 
 /* =========================
@@ -96,4 +91,28 @@ body {
     transform: scale(4);
     opacity: 0;
   }
+}
+.glass-card {
+  background: rgba(255, 255, 255, 0.08);
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+  border: 1px solid rgba(255, 255, 255, 0.18);
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.25);
+  transition: all 0.4s ease;
+}
+
+/* text animation */
+.expand-text {
+  max-height: 3.2rem;
+  overflow: hidden;
+  transition: max-height 0.4s ease;
+}
+
+.glass-card:hover .expand-text {
+  max-height: 10rem;
+}
+
+/* subtle zoom on hover */
+.glass-card:hover {
+  transform: scale(1.05);
 }

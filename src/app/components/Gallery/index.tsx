@@ -38,10 +38,10 @@ const Gallery = () => {
             className="w-full grid gap-4 md:gap-6 h-[120vh] !-z-[1]"
           >
             <SwiperSlide className="!h-fit">
-              <div className="bg-cover bg-center h-48 bg-[url('/gallery/Gallery001.png')]" />
+              <div className="bg-cover bg-center h-48 bg-[url('/gallery/Gallery001.jpg')]" />
             </SwiperSlide>
             <SwiperSlide className="!h-fit">
-              <div className="bg-cover bg-center h-96 bg-[url('/gallery/Gallery002.png')]" />
+              <div className="bg-cover bg-center h-96 bg-[url('/gallery/Gallery002.jpg')]" />
             </SwiperSlide>
             <SwiperSlide className="!h-fit">
               <div className="bg-cover bg-center h-72 bg-[url('/gallery/Gallery003.png')]" />

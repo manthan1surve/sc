@@ -19,6 +19,7 @@ const Hero = () => {
 
   return (
     <div className="w-full z-10 flex flex-col-reverse lg:flex-row justify-between items-start lg:items-center gap-12 px-4 xl:px-0 xl:max-w-6xl mx-auto">
+      
       <div className="w-fit flex flex-col justify-start items-start gap-12">
         <div className="w-fit flex flex-col justify-start items-start">
           <h1>
@@ -26,13 +27,24 @@ const Hero = () => {
               Welcome to
             </span>
             <br />
-            <span className="text-secondary text-4xl md:text-[64px] font-normal leading-[44px] md:leading-[77px]">
+
+            {/* MAIN TITLE */}
+            <span
+              className="text-secondary text-4xl md:text-[64px] font-normal leading-[44px] md:leading-[77px]
+              [-webkit-text-stroke:1.5px_white]"
+            >
               Systematic <br /> Chaos{" "}
             </span>
-            <span className="text-2xl md:text-[40px] font-normal leading-[44px] md:leading-[77px]">
-              2025.
+
+            {/* YEAR */}
+            <span
+              className="text-2xl md:text-[40px] font-normal leading-[44px] md:leading-[77px]
+              text-white [-webkit-text-stroke:1px_#ea7e3f]"
+            >
+              2026.
             </span>
           </h1>
+
           <h3 className="text-base md:text-xl font-normal capitalize mt-4">
             Where Brilliance Meets Adventure!
           </h3>
@@ -40,24 +52,22 @@ const Hero = () => {
 
         {/* BUTTONS */}
         <div className="flex gap-x-4">
-          {/* EXPLORE EVENTS */}
           <button
             type="button"
             onClick={() => router.push("/events")}
             className="px-4 py-2 text-sm md:text-base font-normal capitalize 
             bg-white/20 backdrop-blur-md border border-white/20
-            shadow-lg hover:bg-white/30 transition rounded-lg"
+            shadow-lg hover:bg-white/30 transition"
           >
             Explore Events
           </button>
 
-          {/* BROCHURE DOWNLOAD */}
           <button
             type="button"
             onClick={handleDownload}
             className="px-4 py-2 text-sm md:text-base font-normal capitalize 
             inline-flex items-center gap-x-2 bg-white/15 backdrop-blur-md 
-            border border-white/30 shadow-lg hover:bg-white/30 transition rounded-lg"
+            border border-white/30 shadow-lg hover:bg-white/30 transition"
           >
             <Image
               src="/icons/download.svg"

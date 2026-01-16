@@ -19,21 +19,21 @@ export const events = [
 	},
 	{
 		id: 3,
-		imageFile: "Bingo.png",
-		name: "Bingo (CC)",
+		imageFile: "fifa.png",
+		name: "FIFA (CC)",
 		description:
-			"It’s time to flip the script on classic games! Prepare for a high-energy showdown where quick thinking and teamwork lead to victory. The stakes are high, and the challenges? Unpredictable. Who will rise to claim the win in this action-packed game of chance and skill?.",
+			"Step into the virtual stadium and test your skills on the big screen! Whether you’re a seasoned FIFA player or just playing for fun, this is your chance to enjoy fast-paced football action on the PlayStation 5. No pressure, no rankings—just pure gaming excitement and friendly competition.",
 		formURL:
-			"https://docs.google.com/forms/d/1EyCf25dQDTF5b358fWSsf3V63PDx2vX75C9hswfHI7A/viewform",
+			"https://docs.google.com/forms/d/e/1FAIpQLSer8ktEkcopwj4HAeEg7SWac2H7zN7bVQykt1bB0dPpiBq-gw/viewform",
 	},
 	{
 		id: 4,
-		imageFile: "Bingo.png",
-		name: "Bingo (PRNC)",
+		imageFile: "ic404.png",
+		name: "FIFA (PRNC)",
 		description:
-			"It’s time to flip the script on classic games! Prepare for a high-energy showdown where quick thinking and teamwork lead to victory. The stakes are high, and the challenges? Unpredictable. Who will rise to claim the win in this action-packed game of chance and skill?.",
+			"Step into the virtual stadium and test your skills on the big screen! Whether you’re a seasoned FIFA player or just playing for fun, this is your chance to enjoy fast-paced football action on the PlayStation 5. No pressure, no rankings—just pure gaming excitement and friendly competition.",
 		formURL:
-			"https://docs.google.com/forms/d/1UvrbTPAFZOjbqhBGsKqUi4z1Uq2GIQ97Djr8KdRXMPI/viewform",
+			"https://docs.google.com/forms/d/e/1FAIpQLSeCy1tzBrqlQPXBHkT_ym5G-NOGk2ZhRqCPqcnR4cGXvIkLAg/viewform",
 	},
 	{
 		id: 5,
@@ -127,19 +127,19 @@ export const events = [
 	},
 	{
 		id: 15,
-		imageFile: "Spintech.png",
-		name: "Spintech (CC)",
+		imageFile: "ctf.png",
+		name: "CTF(Capture The flag) (CC)",
 		description:
-			"Enter the arena where creativity, logic, and speed will determine your fate. Each challenge brings you closer to glory, but only the sharpest minds will claim the crown. Ready to prove your coding skills?.",
+			"Dive into the ultimate digital treasure hunt! In this CTF challenge, Put your detective skills to the test! CTF challenges participants to find hidden clues and flags across a website using logic, observation, and basic web knowledge. Solve puzzles, score points, and climb the leaderboard. Every flag you find earns you points… and gets you one step closer to victory. Ready to outsmart the system and claim the crown? ",
 		formURL:
 			"https://docs.google.com/forms/d/1UZa8mt0h4pzQ-PIk2Wlb7ZD3zbJiPX5h3ZjbxrQz9rw/viewform",
 	},
 	{
 		id: 16,
-		imageFile: "Spintech.png",
-		name: "Spintech (PRNC)",
+		imageFile: "ctf.png",
+		name: "CTF(Capture The flag) (PRNC)",
 		description:
-			"Enter the arena where creativity, logic, and speed will determine your fate. Each challenge brings you closer to glory, but only the sharpest minds will claim the crown. Ready to prove your coding skills?.",
+			"Dive into the ultimate digital treasure hunt! In this CTF challenge, Put your detective skills to the test! CTF challenges participants to find hidden clues and flags across a website using logic, observation, and basic web knowledge. Solve puzzles, score points, and climb the leaderboard. Every flag you find earns you points… and gets you one step closer to victory. Ready to outsmart the system and claim the crown? ",
 		formURL:
 			"https://docs.google.com/forms/d/1IGcjTzW-07kme8zgxDPxaLcLQY5N0KJjLZK02rRIMbw/viewform",
 	},
@@ -154,62 +154,62 @@ export const events = [
 	},
 	{
 		id: 18,
-		imageFile: "Mind Dart.png",
-		name: "MindDart (CC)",
+		imageFile: "ctzone.png",
+		name: "CAPTURE THE ZONE (CC)",
 		description:
-			"Unleash your brainpower in this exciting event! Decode riddles, solve memory teasers, and tackle mind-bending challenges in a race against time. Test your wits, stay sharp, and work through each puzzle with creativity and logic. With every challenge, you’ll get one step closer to proving you're the ultimate puzzle master!.",
+			"Capture the Zone is a fast-paced territory control game where aim, defense, and quick decision-making decide the winner. Each player owns a zone with protected targets and must defend it while attacking opponents. As the game progresses through multiple levels, chaos increases with multiple attackers, limited ammunition, power cards, and surprise twists. Points are accumulated across rounds, and consistency is the key to victory",
 		formURL:
 			"https://docs.google.com/forms/d/1LvC12LsJZffuejOTCshJ0BBn6HnfmMK5qgFgODL-ILg/viewform",
 	},
 	{
 		id: 19,
-		imageFile: "Mind Dart.png",
-		name: "MindDart (PRNC)",
+		imageFile: "ctzone.png",
+		name: "CAPTURE THE ZONE (PRNC)",
 		description:
-			"Unleash your brainpower in this exciting event! Decode riddles, solve memory teasers, and tackle mind-bending challenges in a race against time. Test your wits, stay sharp, and work through each puzzle with creativity and logic. With every challenge, you’ll get one step closer to proving you're the ultimate puzzle master!.",
+			"Capture the Zone is a fast-paced territory control game where aim, defense, and quick decision-making decide the winner. Each player owns a zone with protected targets and must defend it while attacking opponents. As the game progresses through multiple levels, chaos increases with multiple attackers, limited ammunition, power cards, and surprise twists. Points are accumulated across rounds, and consistency is the key to victory",
 		formURL:
 			"https://docs.google.com/forms/d/1XXdECdG4CkPABs0Y9p_weWfPT3ZCuFpZC-KSm0ebwkg/viewform",
 	},
 	{
 		id: 20,
-		imageFile: "Scape of Pixels.png",
-		name: "Scape of Pixels (CC)",
+		imageFile: "rr.png",
+		name: "REVOLVER ROULETTE (CC)",
 		description:
-			"Get ready to bring your design vision to life! This is your chance to create something extraordinary, where your creativity takes center stage. Will your design stand out as the best?.",
+			"Step into a high-pressure survival arena inspired by the infamous Buckshot Roulette. Players take turns facing a loaded pistol where every shot could turn the tide of the game. With a mix of strategy, bluffing, and nerve, only those who can think under pressure and use their power cards wisely will make it to the end. Every decision matters—aim carefully, trust cautiously, and survive longer than the rest.",
 		formURL:
 			"https://docs.google.com/forms/d/19KuBkCnzE_fZKHJ7gRx1XvU4gWym-6jUdOebInf-rBc/viewform",
 	},
 	{
 		id: 21,
-		imageFile: "Scape of Pixels.png",
-		name: "Scape of Pixels (PRNC)",
+		imageFile: "rr.png",
+		name: "REVOLVER ROULETTE (PRNC)",
 		description:
-			"Get ready to bring your design vision to life! This is your chance to create something extraordinary, where your creativity takes center stage. Will your design stand out as the best?.",
+			"Step into a high-pressure survival arena inspired by the infamous Buckshot Roulette. Players take turns facing a loaded pistol where every shot could turn the tide of the game. With a mix of strategy, bluffing, and nerve, only those who can think under pressure and use their power cards wisely will make it to the end. Every decision matters—aim carefully, trust cautiously, and survive longer than the rest.",
 		formURL:
 			"https://docs.google.com/forms/d/1TWNKEoVfU7B-2xDFNT08s_pbKUT-gMv36RgvV1GRnnI/viewform",
 	},
 	{
 		id: 22,
-		imageFile: "Powerpact.png",
-		name: "Powerpact (CC)",
+		imageFile: "ic404.png",
+		name: "INFECTED: CLASSROOM 404 (CC)",
 		description:
-			"The ultimate test of teamwork is here! Tied together in a race against time, it’s all about synchronization and overcoming obstacles. The challenge will push both participants to work together and conquer the course. Only the most coordinated teams will emerge victorious.",
+			"The Infected Classroom 404 is a high-energy social deduction game where Humans and Zombies compete in secret roles. Complete missions, spot the infected, deceive your way through debates, and vote wisely—only the smartest survive to the next round.",
 		formURL:
 			"https://docs.google.com/forms/d/11BOnRKhO_k0BKVmMMm4ZXeGerCAYlCyBXXbI6mlBVGM/viewform",
 	},
 	{
 		id: 23,
-		imageFile: "Powerpact.png",
-		name: "Powerpact (PRNC)",
+		imageFile: "ic404.png",
+		name: "INFECTED: CLASSROOM 404 (PRNC)",
 		description:
-			"The ultimate test of teamwork is here! Tied together in a race against time, it’s all about synchronization and overcoming obstacles. The challenge will push both participants to work together and conquer the course. Only the most coordinated teams will emerge victorious.",
+			"The Infected Classroom 404 is a high-energy social deduction game where Humans and Zombies compete in secret roles. Complete missions, spot the infected, deceive your way through debates, and vote wisely—only the smartest survive to the next round.",
 		formURL:
 			"https://docs.google.com/forms/d/13c_gyV7SmBpph0FcpP5gm4kx5wItNriSmEKVhxDy89o/viewform",
 	},
 	{
 		id: 24,
-		imageFile: "Zion Glitch.png",
-		name: "Zion Glitch (CC)",
+		imageFile: "escape room.png",
+		name: "ESCAPE ROOM (CC)",
 		description:
 			"Step into a world where nothing is as it seems. This mind-bending challenge will have you questioning everything as you race to escape the impossible. Only the quickest and sharpest minds will survive. Can you make it out?.",
 		formURL:
@@ -217,8 +217,8 @@ export const events = [
 	},
 	{
 		id: 25,
-		imageFile: "Zion Glitch.png",
-		name: "Zion Glitch (PRNC)",
+		imageFile: "escape room.png",
+		name: "ESCAPE ROOM (PRNC)",
 		description:
 			"Step into a world where nothing is as it seems. This mind-bending challenge will have you questioning everything as you race to escape the impossible. Only the quickest and sharpest minds will survive. Can you make it out?.",
 		formURL:

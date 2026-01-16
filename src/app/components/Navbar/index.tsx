@@ -14,160 +14,129 @@ const navItems = [
 
 const Navbar = () => {
   const pathname = usePathname();
-  const [classes, setClasses] = useState("py-6");
-  const [logoIconSize, setLogoIconSize] = useState(30);
+
+  const [paddingClasses, setPaddingClasses] = useState("py-4 md:py-6");
+  const [logoSize, setLogoSize] = useState(30);
   const [isMenuOpen, setIsMenuOpen] = useState(false);
 
-  const isActivePath = (key: string) => pathname === key;
+  const isActivePath = (path: string) => pathname === path;
 
-  const onScroll = () => {
+  // Shrink navbar on scroll
+  const handleScroll = () => {
     if (window.scrollY > 80) {
-      setClasses("py-2 lg:py-4 shadow-2xl bg-primary ");
+      setPaddingClasses("py-2 md:py-3");
     } else {
-      setClasses("py-6");
+      setPaddingClasses("py-4 md:py-6");
     }
   };
 
   useEffect(() => {
-    const viewPortWidth = document.body.clientWidth;
-    viewPortWidth < 768 ? setLogoIconSize(30) : setLogoIconSize(46);
+    const width = window.innerWidth;
+    setLogoSize(width < 768 ? 30 : 46);
 
-    window.addEventListener("scroll", onScroll);
-
-    return () => window.removeEventListener("scroll", onScroll);
+    window.addEventListener("scroll", handleScroll);
+    return () => window.removeEventListener("scroll", handleScroll);
   }, []);
 
   return (
-    <div className={`w-full fixed z-50 inset-x-0 top-0 transition-all ${classes}`}>
-      <div className="w-full flex justify-between items-center px-4 xl:px-0 xl:max-w-6xl mx-auto">
-        {/* LOGO */}
-        <Link
-          key="home"
-          href="/"
-          className="justify-center items-center gap-2 md:gap-3 flex"
-        >
-          <Image
-            src="/Logo2.png"
-            alt="systematic chaos logo"
-            width={60}
-            height={60}
-            priority
-            loading="eager"
-            quality={100}
-          />
-          <h4 className="text-xl md:text-2xl font-normal uppercase">
-            systematic chaos
-          </h4>
-        </Link>
-
-        {/* MOBILE MENU ICON */}
-        <Image
-          src="/icons/menu.svg"
-          alt="menu"
-          width={28}
-          height={28}
-          priority
-          loading="eager"
-          quality={100}
-          className="block lg:hidden p-1 bg-ternary cursor-pointer"
-          onClick={() => setIsMenuOpen((isOpen) => !isOpen)}
-        />
-
-        {/* MOBILE MENU */}
-        <div
-          className={`w-full fixed inset-y-0 transition-all ${
-            isMenuOpen ? "right-0" : "-right-full"
-          } flex flex-col justify-center items-center gap-4 bg-ternary`}
-        >
-          <Link
-            key="/"
-            href="/"
-            className={`w-full p-2 text-center text-base font-normal capitalize bg-opacity-30 ${
-              isActivePath("/") && "bg-primary"
-            }`}
-            onClick={() => setIsMenuOpen(false)}
-            onKeyDown={(e) => e.key === "Enter" && setIsMenuOpen(false)}
+    <>
+      {/* ===== NAVBAR ===== */}
+      <div className="fixed top-4 md:top-6 left-1/2 -translate-x-1/2 w-full z-50 px-4">
+        <div className="mx-auto xl:max-w-6xl">
+          <div
+            className={`w-full flex items-center justify-between bg-white/10 backdrop-blur-md border border-white/20 shadow-xl rounded-2xl px-5 md:px-6 text-white transition-all duration-300 ${paddingClasses}`}
           >
-            Home
-          </Link>
+            {/* LOGO */}
+            <Link href="/" className="flex items-center gap-3">
+              <Image
+                src="/Logo2.png"
+                alt="Systematic Chaos logo"
+                width={logoSize}
+                height={logoSize}
+                priority
+              />
+              <h4 className="hidden sm:block text-lg md:text-2xl uppercase tracking-wide">
+                systematic chaos
+              </h4>
+            </Link>
 
-          <Link
-            key="/events"
-            href="/events"
-            className={`w-full p-2 text-center text-base font-normal capitalize bg-opacity-30 ${
-              isActivePath("/events") && "bg-primary"
-            }`}
-            onClick={() => setIsMenuOpen(false)}
-            onKeyDown={(e) => e.key === "Enter" && setIsMenuOpen(false)}
-          >
-            Events
-          </Link>
+            {/* MOBILE MENU ICON */}
+            <button
+              onClick={() => setIsMenuOpen(true)}
+              className="lg:hidden p-2 rounded-lg bg-white/20 border border-white/30"
+            >
+              <Image
+                src="/icons/menu.svg"
+                alt="menu"
+                width={22}
+                height={22}
+              />
+            </button>
 
-          <Link
-            key="/teams"
-            href="/teams"
-            className={`w-full p-2 text-center text-base font-normal capitalize bg-opacity-30 ${
-              isActivePath("/teams") && "bg-primary"
-            }`}
-            onClick={() => setIsMenuOpen(false)}
-            onKeyDown={(e) => e.key === "Enter" && setIsMenuOpen(false)}
-          >
-            Teams
-          </Link>
-
-          <Link
-            key="/about-us"
-            href="/about-us"
-            className={`w-full p-2 text-center text-base font-normal capitalize bg-opacity-30 ${
-              isActivePath("/about-us") && "bg-primaryImg"
-            }`}
-            onClick={() => setIsMenuOpen(false)}
-            onKeyDown={(e) => e.key === "Enter" && setIsMenuOpen(false)}
-          >
-            About Us
-          </Link>
-
-          <span
-            className="w-full p-2 text-center text-base font-normal capitalize bg-opacity-30 cursor-pointer"
-            onClick={() => setIsMenuOpen((isOpen) => !isOpen)}
-            onKeyDown={(e) =>
-              e.key === "Enter" && setIsMenuOpen((isOpen) => !isOpen)
-            }
-          >
-            Close
-          </span>
-        </div>
-
-        {/* DESKTOP MENU WITH ANIMATED UNDERLINE */}
-        <div className="hidden lg:flex justify-center items-center gap-7">
-          {navItems.map((item) => {
-            const active = isActivePath(item.href);
-
-            return (
-              <Link
-                key={item.href}
-                href={item.href}
-                className="relative py-1 text-base font-normal capitalize transition duration-200 hover:drop-shadow-[0_0_6px_#ffffff]"
-              >
-                {item.label}
-
-                {active && (
-                  <motion.span
-                    layoutId="navbar-underline"
-                    className="absolute left-0 -bottom-1 h-[2px] w-full bg-ternary rounded-full"
-                    transition={{
-                      type: "spring",
-                      stiffness: 500,
-                      damping: 30,
-                    }}
-                  />
-                )}
-              </Link>
-            );
-          })}
+            {/* DESKTOP MENU */}
+            <nav className="hidden lg:flex gap-8">
+              {navItems.map((item) => {
+                const active = isActivePath(item.href);
+                return (
+                  <Link
+                    key={item.href}
+                    href={item.href}
+                    className="relative py-1 text-base capitalize tracking-wide hover:drop-shadow-[0_0_6px_#ffffff]"
+                  >
+                    {item.label}
+                    {active && (
+                      <motion.span
+                        layoutId="navbar-underline"
+                        className="absolute left-0 -bottom-1 h-[2px] w-full bg-ternary rounded-full"
+                        transition={{
+                          type: "spring",
+                          stiffness: 500,
+                          damping: 30,
+                        }}
+                      />
+                    )}
+                  </Link>
+                );
+              })}
+            </nav>
+          </div>
         </div>
       </div>
-    </div>
+
+      {/* ===== MOBILE DRAWER ===== */}
+      {isMenuOpen && (
+        <div className="fixed inset-0 z-50">
+          {/* Overlay */}
+          <div
+            className="absolute inset-0 bg-black/40 backdrop-blur-sm"
+            onClick={() => setIsMenuOpen(false)}
+          />
+
+          {/* Drawer */}
+          <div className="absolute right-0 top-0 h-full w-[85%] max-w-sm bg-white/10 backdrop-blur-xl border-l border-white/20 flex flex-col items-center justify-center gap-6 text-lg text-white">
+            {["/", "/events", "/teams", "/about-us"].map((path) => (
+              <Link
+                key={path}
+                href={path}
+                onClick={() => setIsMenuOpen(false)}
+                className={`px-8 py-3 rounded-xl border border-white/30 bg-white/20 ${
+                  isActivePath(path) ? "bg-white/40" : ""
+                }`}
+              >
+                {path === "/" ? "Home" : path.replace("/", "")}
+              </Link>
+            ))}
+
+            <button
+              onClick={() => setIsMenuOpen(false)}
+              className="mt-8 px-8 py-3 rounded-xl border border-white/30 bg-white/20"
+            >
+              Close
+            </button>
+          </div>
+        </div>
+      )}
+    </>
   );
 };
 

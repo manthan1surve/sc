@@ -61,7 +61,7 @@ const Events = () => {
                         {event.description}
                       </div>
                       <div className="w-24 h-0.5 bg-secondary" />
-                      <div className="capitalize">JAN 2025</div>
+                      <div className="capitalize">JAN 2026</div>
                     </div>
                   </Link>
                 </SwiperSlide>
