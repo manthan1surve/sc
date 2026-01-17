@@ -115,16 +115,16 @@ const Footer = () => {
             <div className="uppercase font-medium text-secondary">Contact us</div>
 
             <div>
-              <h4>Pankaj Yadav (Admin)</h4>
-              <Link href="tel:+917304559972" className="underline">
-                +91 73045 59972
+              <h4>Anam Kazi (Admin)</h4>
+              <Link href="tel:+919321443831">
+                +91 93214 43831
               </Link>
             </div>
 
             <div>
-              <h4>Sakshi Sanghvi (VCP)</h4>
-              <Link href="tel:+919892216616" className="underline">
-                +91 98922 16616
+              <h4>Archee Patel (VCP OUTREACH)</h4>
+              <Link href="tel:+919987759369">
+                +91 99877 59369
               </Link>
             </div>
 
@@ -156,7 +156,7 @@ const Footer = () => {
               Harshal Singh
             </Link>
             . <br />
-            Modified by Yash Dhanawade and Mustafa Dholkawala
+            Modified by Yash Dhanawade and Manthan Surve
           </span>
         </div>
 

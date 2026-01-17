@@ -1,6 +1,12 @@
 import Footer from "../components/Footer";
 
-const Card = ({ image, name, role }) => (
+interface CardProps {
+  image: string;
+  name: string;
+  role: string;
+}
+
+const Card = ({ image, name, role }: CardProps) => (
   <div className="mx-auto">
     <div
       className="rounded-full border-ternary mx-auto w-48 h-48 lg:w-44 lg:h-44 bg-cover bg-center"
@@ -55,12 +61,28 @@ const Teams = () => {
           Core Committee
         </h2>
 
-        <div className="flex flex-wrap gap-20">
-          <Card image="/core-committee/Snehabhojane.png" name="Sneha Bhojane" role="Chairperson" />
-          <Card image="/core-committee/Rushdakhan.jpg" name="Rushda Khan" role="Director" />
-          <Card image="/core-committee/Sakshi.jpg" name="Sakshi Sanghvi" role="Vice Chairperson" />
-          <Card image="/core-committee/Mustafa.jpg" name="Mustafa Dholkawala" role="Vice Chairperson" />
-          <Card image="/core-committee/ParthRaja.jpg" name="Parth Raja" role="Vice Chairperson" />
+        <div className="w-full flex justify-center gap-32">
+          <Card image="/core-committee/pankaj.jpg" name="Pankaj Yadav" role="Chairperson" />
+          <Card image="/core-committee/disha.jpg" name="Disha Shetty" role="Director" />
+        </div>
+
+        <h2 className="text-secondary text-[28px] md:text-[40px] font-normal leading-[48px]">
+          Vice Chairpersons
+        </h2>
+
+        <div className="flex flex-wrap gap-20 justify-center">
+          <div className="w-52">
+            <Card image="/core-committee/archee.jpg" name="Archee Patel" role="Vice Chairperson" />
+          </div>
+          <div className="w-52">
+            <Card image="/core-committee/manthan.jpg" name="Manthan Surve" role="Vice Chairperson" />
+          </div>
+          <div className="w-52">
+            <Card image="/core-committee/arya.jpg" name="Arya Bansode" role="Vice Chairperson" />
+          </div>
+          <div className="w-52">
+            <Card image="/core-committee/rex.jpg" name="Rex David" role="Vice Chairperson" />
+          </div>
         </div>
       </div>
 

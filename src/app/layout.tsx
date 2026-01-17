@@ -25,7 +25,7 @@ export default function RootLayout({
   children: React.ReactNode;
 }) {
   return (
-    <html lang="en" className={montserratAlternates.variable}>
+    <html lang="en" className={montserratAlternates.variable} suppressHydrationWarning>
       <body className="bg-primaryImg text-white pt-36 xl:pt-56">
         <Navbar />
         {children}

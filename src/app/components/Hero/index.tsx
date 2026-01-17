@@ -9,8 +9,8 @@ const Hero = () => {
 
   const handleDownload = () => {
     const a = document.createElement("a");
-    a.href = "/Systematic Chaos 2025 Brochure.pdf";
-    a.download = "Systematic Chaos 2025 Brochure";
+    a.href = "/Systematic Chaos 2025-26 Brochure.pdf";
+    a.download = "Systematic Chaos 2025-26 Brochure";
     a.target = "_blank";
     document.body.appendChild(a);
     a.click();
