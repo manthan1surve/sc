@@ -17,6 +17,10 @@ export const metadata: Metadata = {
   title: "Systematic Chaos by IgnITe",
   description:
     "Annual cultural intercollegiate festival, proudly hosted by the IT department at Colaba campus.",
+
+  icons: {
+    icon: "/favicon.ico",
+  },
 };
 
 export default function RootLayout({
