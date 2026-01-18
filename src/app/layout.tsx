@@ -19,7 +19,7 @@ export const metadata: Metadata = {
     "Annual cultural intercollegiate festival, proudly hosted by the IT department at Colaba campus.",
 
   icons: {
-    icon: "/favicon.ico",
+    icon: "Logo2.png",
   },
 };
 
