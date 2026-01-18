@@ -71,7 +71,7 @@ const Teams = () => {
         </h2>
 
         <div className="flex flex-wrap gap-20 justify-center">
-          <div className="w-52">
+          <div className="w-52 h-50">
             <Card image="/core-committee/archee.jpg" name="Archee Patel" role="Vice Chairperson" />
           </div>
           <div className="w-52">
