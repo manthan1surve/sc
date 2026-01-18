@@ -1,7 +1,14 @@
 import Image from "next/image";
 import Link from "next/link";
 
-const PillarCard = ({ image, name, role, wide = false }) => {
+type PillarCardProps = {
+  image: string;
+  name: string;
+  role: string;
+  wide?: boolean;
+};
+
+const PillarCard = ({ image, name, role, wide = false }: PillarCardProps) => {
   return (
     <div className="mx-auto flex flex-col items-center">
       {/* Image */}
@@ -32,7 +39,7 @@ const PillarCard = ({ image, name, role, wide = false }) => {
   );
 };
 
-const Pillars = () => {
+const Pillars = (): JSX.Element => {
   return (
     <div className="w-full z-10 flex flex-col md:flex-row md:flex-wrap justify-between items-start px-4 xl:px-0 xl:max-w-6xl mx-auto gap-20">
       {/* ✅ Only Hemlata wider */}
