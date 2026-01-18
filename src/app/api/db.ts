@@ -28,7 +28,7 @@ export const events = [
 	},
 	{
 		id: 4,
-		imageFile: "ic404.png",
+		imageFile: "fifa.png",
 		name: "FIFA (PRNC)",
 		description:
 			"Step into the virtual stadium and test your skills on the big screen! Whether you’re a seasoned FIFA player or just playing for fun, this is your chance to enjoy fast-paced football action on the PlayStation 5. No pressure, no rankings—just pure gaming excitement and friendly competition.",
